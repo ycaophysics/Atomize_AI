@@ -1,0 +1,5 @@
+{
+  "name": "Magic ToDo MVP",
+  "description": "A smart to-do list that uses AI to break down complex tasks into manageable steps and estimate time.",
+  "requestFramePermissions": []
+}
